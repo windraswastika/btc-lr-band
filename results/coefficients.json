@@ -1,0 +1,46 @@
+{
+  "config": {
+    "begin_date": "2012-01-01",
+    "data_start_date": "2011-06-27",
+    "stabilize_date": "2023-07-01",
+    "top_a": 2.9,
+    "top_shift": 1400.0,
+    "bottom_a": 2.788,
+    "bottom_shift": 1200.0,
+    "curve_c": 19.463,
+    "window_size": 730,
+    "ignore_last_rows": 180,
+    "begin_with_high": false,
+    "first_high_scale": 0.6,
+    "force_not_high": [
+      "2021-11-08"
+    ],
+    "force_high": [
+      "2021-04-14"
+    ]
+  },
+  "overshoot": {
+    "slope": -0.0004328697939916523,
+    "intercept": 0.9182212921628465
+  },
+  "undershoot": {
+    "slope": -0.00023510944201596954,
+    "intercept": 0.6174987824651738
+  },
+  "rows": 5660,
+  "first_date": "2011-06-27",
+  "last_date": "2026-12-24",
+  "last_index_pct": 0.0,
+  "snapshot_sha256": "c953f7e36e25625289c91c377958d3707f005fa683e2351a20f10175b93219d2",
+  "python": "3.13.5",
+  "high_dates": [
+    "2013-12-04",
+    "2017-12-16",
+    "2021-04-14"
+  ],
+  "low_dates": [
+    "2015-01-14",
+    "2018-12-15",
+    "2022-11-09"
+  ]
+}
